@@ -39,6 +39,7 @@ export const PageHeader: React.FC = () => (
       <nav aria-label="Main" className="flex items-center gap-6 md:gap-10 text-[11px] uppercase tracking-[0.3em] font-bold">
         <a href="/services" className="hidden sm:inline text-[var(--text-secondary)] hover:text-[var(--text-primary)] transition-colors">Services</a>
         <a href="/work" className="hidden sm:inline text-[var(--text-secondary)] hover:text-[var(--text-primary)] transition-colors">Work</a>
+        <a href="/insights" className="hidden md:inline text-[var(--text-secondary)] hover:text-[var(--text-primary)] transition-colors">Insights</a>
         <a href="/" className="flex items-center gap-3 text-[var(--text-secondary)] hover:text-[var(--text-primary)] transition-colors group">
           <ArrowLeft size={14} className="transition-transform duration-300 group-hover:-translate-x-1" />
           Home
@@ -112,6 +113,13 @@ export const SiteFooter: React.FC = () => (
             <li key={c.slug}><a href={`/${c.slug}`} className="hover:text-[var(--accent-color)] transition-colors">{c.name}</a></li>
           ))}
           <li><a href="/work" className="text-[var(--text-secondary)] hover:text-[var(--accent-color)] transition-colors">Video work</a></li>
+        </ul>
+        <h2 className="!text-[11px] !font-sans uppercase tracking-[0.3em] font-bold text-[var(--text-secondary)] mt-10 mb-5">Insights</h2>
+        <ul className="space-y-3">
+          {ROUTES.articles.slice(0, 4).map((a) => (
+            <li key={a.slug}><a href={`/${a.slug}`} className="hover:text-[var(--accent-color)] transition-colors">{a.name}</a></li>
+          ))}
+          <li><a href="/insights" className="text-[var(--text-secondary)] hover:text-[var(--accent-color)] transition-colors">All guides</a></li>
         </ul>
       </div>
       <div>

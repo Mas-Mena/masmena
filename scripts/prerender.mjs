@@ -54,7 +54,7 @@ const ROUTES = [
   // descriptions come from src/data/routes.json, shared with the app.
   ...(() => {
     const r = JSON.parse(readFileSync(path.join(ROOT, 'src/data/routes.json'), 'utf8'));
-    return [r.hub, ...r.services, ...r.caseStudies].map((p) => ({
+    return [r.hub, ...r.services, ...r.caseStudies, r.insights, ...r.articles].map((p) => ({
       path: '/' + p.slug,
       out: p.slug + '.html',
       title: p.title,

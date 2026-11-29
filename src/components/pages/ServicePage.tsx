@@ -1,6 +1,7 @@
 import React from 'react';
 import { ArrowUpRight } from 'lucide-react';
 import { ROUTES, SERVICES, caseBySlug, type ServicePage as Service } from '../../data/pages';
+import { ARTICLES } from '../../data/articles';
 import { Breadcrumb, JsonLd, Label, PageCta, PageShell, SITE, breadcrumbLd, faqLd, usePageMeta } from './PageParts';
 
 const ServicePage: React.FC<{ service: Service }> = ({ service: s }) => {
@@ -142,6 +143,24 @@ const ServicePage: React.FC<{ service: Service }> = ({ service: s }) => {
           ))}
         </dl>
       </section>
+
+      {/* Guides that link to this service */}
+      {ARTICLES.some((a) => a.related.includes(s.slug)) && (
+        <section className="mt-24 md:mt-32" aria-labelledby="guides-h">
+          <Label>Guides</Label>
+          <h2 id="guides-h" className="font-display text-[32px] md:text-[48px] font-medium tracking-tight mb-10">Read more about {meta.name.toLowerCase()}</h2>
+          <ul className="border-t border-[var(--border-color)]">
+            {ARTICLES.filter((a) => a.related.includes(s.slug)).map((a) => (
+              <li key={a.slug} className="border-b border-[var(--border-color)]">
+                <a href={`/${a.slug}`} className="group flex justify-between items-center gap-6 py-6 hover:pl-4 transition-all duration-300">
+                  <span className="text-[18px] md:text-[24px] tracking-tight">{a.h1}</span>
+                  <ArrowUpRight size={20} className="text-white/40 group-hover:text-white transition-colors flex-shrink-0" />
+                </a>
+              </li>
+            ))}
+          </ul>
+        </section>
+      )}
 
       {/* Other services */}
       <section className="mt-24 md:mt-32" aria-labelledby="other-h">

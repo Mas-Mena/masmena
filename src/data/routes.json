@@ -67,5 +67,60 @@
     "slug": "services",
     "title": "Marketing Services in Amman, Jordan & the GCC | MAS MENA",
     "description": "All MAS MENA services: influencer marketing, content production, social media, SEO and GEO, e-commerce and experiential marketing for brands in Jordan and the GCC."
-  }
+  },
+  "insights": {
+    "slug": "insights",
+    "title": "Marketing Insights for Jordan & the GCC | MAS MENA",
+    "description": "Guides from MAS MENA on social media, influencer rules, GEO, Ramadan campaigns, Arabic content and product launches for brands in Jordan and the GCC."
+  },
+  "articles": [
+    {
+      "slug": "social-media-management-cost-jordan",
+      "name": "How much does social media management cost in Jordan?",
+      "title": "Social Media Management Cost in Jordan (2026) | MAS MENA",
+      "description": "What social media management costs in Jordan, what decides the price, and what MAS MENA plans from 700 JOD a month include. How to compare agency quotes."
+    },
+    {
+      "slug": "how-to-choose-marketing-agency-amman",
+      "name": "How to choose a marketing agency in Amman",
+      "title": "How to Choose a Marketing Agency in Amman: 12 Questions | MAS MENA",
+      "description": "12 questions to ask before hiring a marketing agency in Amman, Jordan: work, team, Arabic copy, what the fee includes, contracts and how results are measured."
+    },
+    {
+      "slug": "influencer-marketing-rules-saudi-uae",
+      "name": "Influencer marketing rules in Saudi Arabia and the UAE",
+      "title": "Influencer Rules in Saudi Arabia & UAE: Mawthooq & Advertiser Permit",
+      "description": "What brands need to know about Saudi Arabia's Mawthooq licence and the UAE Advertiser Permit before paying influencers, with a compliance checklist."
+    },
+    {
+      "slug": "what-is-geo-generative-engine-optimization",
+      "name": "What is GEO (generative engine optimisation)?",
+      "title": "What Is GEO? Get Your Brand Recommended by AI Tools | MAS MENA",
+      "description": "Generative engine optimisation explained: how ChatGPT, Gemini, Copilot and Perplexity choose brands to recommend, and a GEO checklist for your site and beyond."
+    },
+    {
+      "slug": "ramadan-marketing-plan-2027",
+      "name": "Ramadan 2027 marketing planning timeline",
+      "title": "Ramadan 2027 Marketing Plan & Timeline for Jordan & GCC | MAS MENA",
+      "description": "Ramadan 2027 is expected to start on 8 February. A month-by-month marketing timeline, key dates and what works in Ramadan content for Jordan and the GCC."
+    },
+    {
+      "slug": "social-media-platforms-jordan",
+      "name": "Social media platforms in Jordan (2027 data)",
+      "title": "Social Media Users in Jordan by Platform (2027 Data) | MAS MENA",
+      "description": "Jordan had 7.21 million social media users in October 2026. Ad reach for YouTube, Facebook, Instagram, Snapchat, LinkedIn, TikTok and X, and what it means for brands."
+    },
+    {
+      "slug": "arabic-content-dialects",
+      "name": "Arabic content: dialects, tone and translation mistakes",
+      "title": "Arabic Content Marketing: Dialects & Translation Mistakes | MAS MENA",
+      "description": "When to use Jordanian, Gulf or Modern Standard Arabic in marketing, the most common translation mistakes, and a simple process for Arabic content that works."
+    },
+    {
+      "slug": "fmcg-product-launch-jordan",
+      "name": "How to launch a food or drink product in Jordan",
+      "title": "Launching a Food or Drink Product in Jordan: Checklist | MAS MENA",
+      "description": "A three-month marketing checklist for launching a food or drink product in Jordan: packaging, content, creators, sampling, activations and retail support."
+    }
+  ]
 }

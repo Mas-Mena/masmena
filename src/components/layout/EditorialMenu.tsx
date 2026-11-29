@@ -9,6 +9,7 @@ interface EditorialMenuProps {
 
 const navLinks = [
   { name: 'Services', href: '/services' },
+  { name: 'Insights', href: '/insights' },
   { name: 'Why Us', href: '/#why-us' },
   { name: 'Workflow', href: '/#process' },
   { name: 'About', href: '/#about' },
