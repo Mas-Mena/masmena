@@ -487,11 +487,15 @@ const EditorialHero: React.FC = () => {
       {/* Hero Content Section */}
       <div className="flex container-custom relative z-10 w-full flex-col items-start pt-10 md:pt-0 pb-8 md:pb-20 lg:pb-[72px] pointer-events-none select-none">
         
-        {/* Hero Title */}
+        {/* Hero Title: the h1 says what MAS is and where (for search engines and AI);
+            the slogan below keeps the same look as before. */}
+        <h1 className="subtext-reveal !font-sans !text-[10px] md:!text-[11px] uppercase tracking-[0.3em] font-bold text-[var(--text-secondary)] !leading-normal !tracking-[0.3em] mb-3 md:mb-4">
+          Marketing agency in Amman, Jordan
+        </h1>
         <AnimatedTitle
-          tag="h1"
+          tag="span"
           lines={['Connect. Create. Thrive.']}
-          className="font-display text-[32px] md:text-[52px] leading-[1.15] max-w-[493px] mb-3 md:mb-6 text-left"
+          className="block font-display text-[32px] md:text-[52px] leading-[1.15] max-w-[493px] mb-3 md:mb-6 text-left"
         />
 
         {/* Description Subtext */}
