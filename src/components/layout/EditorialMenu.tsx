@@ -8,15 +8,16 @@ interface EditorialMenuProps {
 }
 
 const navLinks = [
-  { name: 'Why Us', href: '#why-us' },
-  { name: 'Workflow', href: '#process' },
-  { name: 'About', href: '#about' },
-  { name: 'Testimonials', href: '#testimonials' },
-  { name: 'Awards', href: '#awards' },
-  { name: 'Tools', href: '#tools' },
-  { name: 'Pricing', href: '#pricing' },
-  { name: 'FAQ', href: '#faq' },
-  { name: 'Contact', href: '#contact' },
+  { name: 'Services', href: '/services' },
+  { name: 'Why Us', href: '/#why-us' },
+  { name: 'Workflow', href: '/#process' },
+  { name: 'About', href: '/#about' },
+  { name: 'Testimonials', href: '/#testimonials' },
+  { name: 'Awards', href: '/#awards' },
+  { name: 'Tools', href: '/#tools' },
+  { name: 'Pricing', href: '/#pricing' },
+  { name: 'FAQ', href: '/#faq' },
+  { name: 'Contact', href: '/#contact' },
 ];
 
 const EditorialMenu: React.FC<EditorialMenuProps> = ({ isOpen, onClose }) => {

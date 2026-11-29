@@ -21,6 +21,7 @@
  */
 import { mkdir, readFile, readdir, writeFile } from 'node:fs/promises';
 import { createHash } from 'node:crypto';
+import { readFileSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 import path from 'node:path';
 import { preview } from 'vite';
@@ -49,6 +50,17 @@ const ROUTES = [
     description:
       'Selected campaigns, branding and digital work by MAS MENA, a full-service marketing agency in Amman, Jordan, for brands across Jordan, the GCC and beyond.',
   },
+  // Service pages, case studies and the services hub: URLs, titles and
+  // descriptions come from src/data/routes.json, shared with the app.
+  ...(() => {
+    const r = JSON.parse(readFileSync(path.join(ROOT, 'src/data/routes.json'), 'utf8'));
+    return [r.hub, ...r.services, ...r.caseStudies].map((p) => ({
+      path: '/' + p.slug,
+      out: p.slug + '.html',
+      title: p.title,
+      description: p.description,
+    }));
+  })(),
 ];
 
 // Never load these while prerendering: analytics would record fake visits,

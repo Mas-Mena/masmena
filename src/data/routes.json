@@ -1,0 +1,71 @@
+{
+  "services": [
+    {
+      "slug": "influencer-marketing-jordan",
+      "name": "Influencer & Creator Marketing",
+      "title": "Influencer Marketing Agency in Jordan & the GCC | MAS MENA",
+      "description": "Influencer and creator campaigns in Jordan, Saudi Arabia, the UAE and the GCC: creator selection, briefs, contracts, content approval and performance reports. MAS MENA, Amman."
+    },
+    {
+      "slug": "content-production-amman",
+      "name": "Content Production",
+      "title": "Video & Photography Production in Amman, Jordan | MAS MENA",
+      "description": "Short-form video, TV commercials, 3D product videos and product, lifestyle and corporate photography, produced in-house by MAS MENA in Amman for brands in Jordan and the GCC."
+    },
+    {
+      "slug": "social-media-agency-amman",
+      "name": "Social Media Management",
+      "title": "Social Media Agency in Amman, Jordan | MAS MENA",
+      "description": "Social media management in Arabic and English: content plans, design, reels and TikToks, posting, community management and monthly reports. Plans from 700 JOD a month."
+    },
+    {
+      "slug": "seo-digital-marketing-jordan",
+      "name": "SEO & Digital Marketing",
+      "title": "SEO, GEO & Digital Marketing Agency in Jordan | MAS MENA",
+      "description": "SEO, generative engine optimisation (GEO) for AI search, digital PR and media outreach for brands in Jordan and the GCC, in Arabic and English. MAS MENA, Amman."
+    },
+    {
+      "slug": "ecommerce-shopify-jordan",
+      "name": "E-commerce & Shopify",
+      "title": "Shopify & E-commerce Agency in Jordan | MAS MENA",
+      "description": "Shopify store design and development, conversion rate optimisation and e-commerce strategy for brands selling online in Jordan, Saudi Arabia, the UAE and the GCC."
+    },
+    {
+      "slug": "experiential-marketing-jordan",
+      "name": "Experiential Marketing",
+      "title": "Experiential Marketing & Brand Activations in Jordan | MAS MENA",
+      "description": "Brand activations, pop-up experiences, sampling, events and on-ground campaigns in Jordan and the GCC, planned, produced and filmed by MAS MENA."
+    }
+  ],
+  "caseStudies": [
+    {
+      "slug": "case-study-super-drink",
+      "name": "Super Drink",
+      "title": "Super Drink brand identity case study | MAS MENA",
+      "description": "How MAS MENA built the Super Drink brand: visual identity, can packaging, merchandise, branded vehicles, website and product photography for a Jordanian canned drinks brand."
+    },
+    {
+      "slug": "case-study-mog",
+      "name": "MOG",
+      "title": "MOG marketplace branding and web case study | MAS MENA",
+      "description": "How MAS MENA handled branding, marketing and web development for MOG, a fashion marketplace built from scratch in Jordan."
+    },
+    {
+      "slug": "case-study-wild-tiger",
+      "name": "Wild Tiger",
+      "title": "Wild Tiger energy drink TV commercial case study | MAS MENA",
+      "description": "How MAS MENA produced the Wild Tiger TV commercial and an ASMR film for the energy drink brand, on time and on a tight brief."
+    },
+    {
+      "slug": "case-study-chupa-chups",
+      "name": "Chupa Chups Sparkling",
+      "title": "Chupa Chups Sparkling 3D product video case study | MAS MENA",
+      "description": "How MAS MENA created a 3D product video and social content for Chupa Chups Sparkling drinks in Jordan."
+    }
+  ],
+  "hub": {
+    "slug": "services",
+    "title": "Marketing Services in Amman, Jordan & the GCC | MAS MENA",
+    "description": "All MAS MENA services: influencer marketing, content production, social media, SEO and GEO, e-commerce and experiential marketing for brands in Jordan and the GCC."
+  }
+}
