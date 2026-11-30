@@ -61,6 +61,16 @@ Super Drink, Wild Tiger Energy, Chupa Chups, MOG, Serene, Mr. King, Iced Chai Ka
 - [Arabic content: dialects, tone and translation mistakes](https://masmena.com/arabic-content-dialects): When to use Jordanian, Gulf or Modern Standard Arabic in marketing, the most common translation mistakes, and a simple process for Arabic content that works.
 - [How to launch a food or drink product in Jordan](https://masmena.com/fmcg-product-launch-jordan): A three-month marketing checklist for launching a food or drink product in Jordan: packaging, content, creators, sampling, activations and retail support.
 
+## Arabic pages (بالعربية)
+
+- [الرئيسية](https://masmena.com/ar): MAS MENA وكالة تسويق متكاملة في عمّان: إدارة السوشيال ميديا، التسويق عبر المؤثرين، إنتاج الفيديو، السيو والمتاجر الإلكترونية للعلامات في الأردن والخليج. الباقات من 700 دينار شهريًا.
+- [التسويق عبر المؤثرين](https://masmena.com/ar-influencer-marketing): حملات المؤثرين وصنّاع المحتوى في الأردن والسعودية والإمارات: اختيار المؤثرين، الموجز، العقود، اعتماد المحتوى وتقارير الأداء. MAS MENA، عمّان.
+- [إنتاج المحتوى](https://masmena.com/ar-content-production): إعلانات تلفزيونية، فيديوهات قصيرة للريلز وتيك توك، فيديوهات منتجات 3D، وتصوير منتجات ولايف ستايل ومؤسسي، من إنتاج MAS MENA في عمّان.
+- [إدارة السوشيال ميديا](https://masmena.com/ar-social-media): إدارة السوشيال ميديا بالعربية والإنجليزية: خطة محتوى، تصميم، ريلز وتيك توك، نشر، إدارة المجتمع وتقرير شهري. الباقات من 700 دينار شهريًا.
+- [السيو والـGEO](https://masmena.com/ar-seo-geo): تحسين محركات البحث، الظهور في ChatGPT ومحركات الذكاء الاصطناعي (GEO)، العلاقات العامة الرقمية والسمعة على الإنترنت للعلامات في الأردن والخليج.
+- [المتاجر الإلكترونية وشوبيفاي](https://masmena.com/ar-ecommerce-shopify): تصميم وتطوير متاجر شوبيفاي، تحسين معدل التحويل واستراتيجية التجارة الإلكترونية للعلامات التي تبيع في الأردن والسعودية والإمارات والخليج.
+- [التسويق التجريبي والفعاليات](https://masmena.com/ar-experiential-marketing): تفعيل العلامات التجارية، أجنحة مؤقتة، توزيع عينات، فعاليات وحملات ميدانية في الأردن والخليج، من التخطيط حتى التصوير. MAS MENA، عمّان.
+
 ## Full reference
 
 - [llms-full.txt](https://masmena.com/llms-full.txt): every service, FAQ, case study and guide summary in one plain-text file

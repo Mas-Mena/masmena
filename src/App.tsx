@@ -5,7 +5,7 @@ import EditorialHero from './components/sections/EditorialHero';
 import CustomCursor from './components/ui/CustomCursor';
 import GlobalGridLines from './components/ui/GlobalGridLines';
 import { SiteFooter } from './components/pages/PageParts';
-import { serviceBySlug, caseBySlug } from './data/pages';
+import { serviceBySlug, caseBySlug, ROUTES } from './data/pages';
 import { articleBySlug } from './data/articles';
 
 // Lazy-load below-fold sections — each becomes its own JS chunk
@@ -25,6 +25,7 @@ const CaseStudyPage         = lazy(() => import('./components/pages/CaseStudyPag
 const ServicesHub           = lazy(() => import('./components/pages/ServicesHub'));
 const ArticlePage           = lazy(() => import('./components/pages/ArticlePage'));
 const InsightsHub           = lazy(() => import('./components/pages/InsightsHub'));
+const ArabicRoute           = lazy(() => import('./components/pages/ArabicRoute'));
 
 // Minimal invisible placeholder while lazy chunks load
 const SectionFallback = () => (
@@ -60,6 +61,7 @@ function App() {
   const isServicesHub = slug === 'services';
   const article = articleBySlug(slug);
   const isInsights = slug === 'insights';
+  const isArabic = ROUTES.ar.some((r) => r.slug === slug);
 
   return (
     <SmoothScroll>
@@ -67,7 +69,11 @@ function App() {
         <CustomCursor />
         <GlobalGridLines />
         
-        {service ? (
+        {isArabic ? (
+          <Suspense fallback={<SectionFallback />}>
+            <ArabicRoute slug={slug} />
+          </Suspense>
+        ) : service ? (
           <Suspense fallback={<SectionFallback />}>
             <ServicePage service={service} />
           </Suspense>

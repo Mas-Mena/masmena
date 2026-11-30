@@ -202,3 +202,16 @@ html.lenis { height: auto; }
 }
 
 
+
+/* Arabic pages: Arabic font, and no letter-spacing (it breaks joined Arabic letters). */
+.arabic {
+  --font-sans: "IBM Plex Sans Arabic", "Montserrat", system-ui, sans-serif;
+  --font-display: "IBM Plex Sans Arabic", "Cormorant Garamond", serif;
+  font-family: var(--font-sans);
+}
+.arabic *:not([lang="en"]) {
+  letter-spacing: 0 !important;
+}
+.arabic .uppercase:not([lang="en"]) {
+  text-transform: none;
+}

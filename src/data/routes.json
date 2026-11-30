@@ -122,5 +122,56 @@
       "title": "Launching a Food or Drink Product in Jordan: Checklist | MAS MENA",
       "description": "A three-month marketing checklist for launching a food or drink product in Jordan: packaging, content, creators, sampling, activations and retail support."
     }
+  ],
+  "ar": [
+    {
+      "slug": "ar",
+      "en": "",
+      "name": "الرئيسية",
+      "title": "MAS MENA | شركة تسويق في عمّان، الأردن والخليج",
+      "description": "MAS MENA وكالة تسويق متكاملة في عمّان: إدارة السوشيال ميديا، التسويق عبر المؤثرين، إنتاج الفيديو، السيو والمتاجر الإلكترونية للعلامات في الأردن والخليج. الباقات من 700 دينار شهريًا."
+    },
+    {
+      "slug": "ar-influencer-marketing",
+      "en": "influencer-marketing-jordan",
+      "name": "التسويق عبر المؤثرين",
+      "title": "وكالة تسويق عبر المؤثرين في الأردن والخليج | MAS MENA",
+      "description": "حملات المؤثرين وصنّاع المحتوى في الأردن والسعودية والإمارات: اختيار المؤثرين، الموجز، العقود، اعتماد المحتوى وتقارير الأداء. MAS MENA، عمّان."
+    },
+    {
+      "slug": "ar-content-production",
+      "en": "content-production-amman",
+      "name": "إنتاج المحتوى",
+      "title": "إنتاج الفيديو والتصوير في عمّان، الأردن | MAS MENA",
+      "description": "إعلانات تلفزيونية، فيديوهات قصيرة للريلز وتيك توك، فيديوهات منتجات 3D، وتصوير منتجات ولايف ستايل ومؤسسي، من إنتاج MAS MENA في عمّان."
+    },
+    {
+      "slug": "ar-social-media",
+      "en": "social-media-agency-amman",
+      "name": "إدارة السوشيال ميديا",
+      "title": "شركة إدارة سوشيال ميديا في عمّان، الأردن | MAS MENA",
+      "description": "إدارة السوشيال ميديا بالعربية والإنجليزية: خطة محتوى، تصميم، ريلز وتيك توك، نشر، إدارة المجتمع وتقرير شهري. الباقات من 700 دينار شهريًا."
+    },
+    {
+      "slug": "ar-seo-geo",
+      "en": "seo-digital-marketing-jordan",
+      "name": "السيو والـGEO",
+      "title": "شركة سيو وتسويق رقمي في الأردن (SEO وGEO) | MAS MENA",
+      "description": "تحسين محركات البحث، الظهور في ChatGPT ومحركات الذكاء الاصطناعي (GEO)، العلاقات العامة الرقمية والسمعة على الإنترنت للعلامات في الأردن والخليج."
+    },
+    {
+      "slug": "ar-ecommerce-shopify",
+      "en": "ecommerce-shopify-jordan",
+      "name": "المتاجر الإلكترونية وشوبيفاي",
+      "title": "تصميم متاجر شوبيفاي والتجارة الإلكترونية في الأردن | MAS MENA",
+      "description": "تصميم وتطوير متاجر شوبيفاي، تحسين معدل التحويل واستراتيجية التجارة الإلكترونية للعلامات التي تبيع في الأردن والسعودية والإمارات والخليج."
+    },
+    {
+      "slug": "ar-experiential-marketing",
+      "en": "experiential-marketing-jordan",
+      "name": "التسويق التجريبي والفعاليات",
+      "title": "التسويق التجريبي وتفعيل العلامات في الأردن | MAS MENA",
+      "description": "تفعيل العلامات التجارية، أجنحة مؤقتة، توزيع عينات، فعاليات وحملات ميدانية في الأردن والخليج، من التخطيط حتى التصوير. MAS MENA، عمّان."
+    }
   ]
 }

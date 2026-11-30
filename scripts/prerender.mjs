@@ -54,14 +54,31 @@ const ROUTES = [
   // descriptions come from src/data/routes.json, shared with the app.
   ...(() => {
     const r = JSON.parse(readFileSync(path.join(ROOT, 'src/data/routes.json'), 'utf8'));
-    return [r.hub, ...r.services, ...r.caseStudies, r.insights, ...r.articles].map((p) => ({
+    const en = [r.hub, ...r.services, ...r.caseStudies, r.insights, ...r.articles].map((p) => ({
       path: '/' + p.slug,
       out: p.slug + '.html',
       title: p.title,
       description: p.description,
+      type: r.articles.includes(p) || r.caseStudies.includes(p) ? 'article' : 'website',
     }));
+    // Arabic pages (right-to-left), each paired with its English twin for hreflang.
+    const ar = r.ar.map((p) => ({
+      path: '/' + p.slug,
+      out: p.slug + '.html',
+      title: p.title,
+      description: p.description,
+      lang: 'ar',
+      en: '/' + p.en,
+    }));
+    return [...en, ...ar];
   })(),
 ];
+
+// English path -> Arabic path, for hreflang links on the English pages.
+const AR_OF = Object.fromEntries(ROUTES.filter((r) => r.lang === 'ar').map((r) => [r.en, r.path]));
+const AR_FONT_LINK =
+  '<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap" />';
+const OG_IMAGE = SITE_URL + '/images/show-case-poster.webp';
 
 // Never load these while prerendering: analytics would record fake visits,
 // and the videos/fonts are heavy and not needed to capture the HTML.
@@ -90,10 +107,43 @@ function buildPage(template, route, rootHtml) {
   let html = template;
 
   const canonical = SITE_URL + (route.path === '/' ? '/' : route.path);
+  const isAr = route.lang === 'ar';
+
+  // Language versions: English is the default (x-default), Arabic where a twin exists.
+  const enPath = isAr ? route.en : route.path;
+  const arPath = isAr ? route.path : AR_OF[route.path];
+  const abs = (p) => SITE_URL + (p === '/' ? '/' : p);
+  const alternates = arPath
+    ? `\n    <link rel="alternate" hreflang="en" href="${abs(enPath)}" />` +
+      `\n    <link rel="alternate" hreflang="ar" href="${abs(arPath)}" />` +
+      `\n    <link rel="alternate" hreflang="x-default" href="${abs(enPath)}" />`
+    : '';
+
+  // Link previews (WhatsApp, LinkedIn, Facebook, X) and AI crawlers read these.
+  const title = route.title ?? (template.match(/<title>([\s\S]*?)<\/title>/) || [])[1] ?? 'MAS MENA';
+  const description =
+    route.description ?? (template.match(/<meta name="description" content="([^"]*)"/) || [])[1] ?? '';
+  const og = [
+    ['og:type', route.type || 'website'],
+    ['og:site_name', 'MAS MENA'],
+    ['og:locale', isAr ? 'ar_JO' : 'en_US'],
+    ['og:url', canonical],
+    ['og:title', route.title ? escapeAttr(route.title) : title],
+    ['og:description', route.description ? escapeAttr(route.description) : description],
+    ['og:image', OG_IMAGE],
+    ['og:image:width', '1600'],
+    ['og:image:height', '900'],
+  ]
+    .map(([k, v]) => `\n    <meta property="${k}" content="${v}" />`)
+    .join('') +
+    `\n    <meta name="twitter:card" content="summary_large_image" />` +
+    `\n    <meta name="twitter:image" content="${OG_IMAGE}" />`;
+
   html = html.replace(
     '</head>',
-    `    <link rel="canonical" href="${canonical}" />${BOOT_SNIPPET}\n  </head>`
+    `    <link rel="canonical" href="${canonical}" />${alternates}${og}${isAr ? '\n    ' + AR_FONT_LINK : ''}${BOOT_SNIPPET}\n  </head>`
   );
+  if (isAr) html = html.replace('<html lang="en"', '<html lang="ar" dir="rtl"');
 
   if (route.title) {
     html = html.replace(/<title>[\s\S]*?<\/title>/, `<title>${escapeText(route.title)}</title>`);

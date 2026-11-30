@@ -133,7 +133,7 @@ export const SiteFooter: React.FC = () => (
       </div>
     </div>
     <div className="container-custom py-8 border-t border-[var(--border-color)] flex flex-wrap gap-6 justify-between items-center text-[10px] uppercase tracking-[0.3em] text-[var(--text-secondary)]">
-      <div>© {new Date().getFullYear()} MAS MENA®</div>
+      <div>© {new Date().getFullYear()} MAS MENA® · <a href="/ar" hrefLang="ar" lang="ar" className="hover:text-[var(--text-primary)] transition-colors">العربية</a></div>
       <div className="flex gap-6 items-center">
         <a href="https://www.facebook.com/ModernAdvancedServices" target="_blank" rel="noopener noreferrer" className="hover:text-[var(--text-primary)] transition-colors p-1" aria-label="Facebook"><Facebook size={16} /></a>
         <a href="https://www.instagram.com/modern.advanced.services/" target="_blank" rel="noopener noreferrer" className="hover:text-[var(--text-primary)] transition-colors p-1" aria-label="Instagram"><Instagram size={16} /></a>

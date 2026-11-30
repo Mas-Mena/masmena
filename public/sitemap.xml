@@ -132,4 +132,32 @@
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
+  <url>
+    <loc>https://masmena.com/ar</loc>
+    <lastmod>2026-11-30</lastmod>
+  </url>
+  <url>
+    <loc>https://masmena.com/ar-influencer-marketing</loc>
+    <lastmod>2026-11-30</lastmod>
+  </url>
+  <url>
+    <loc>https://masmena.com/ar-content-production</loc>
+    <lastmod>2026-11-30</lastmod>
+  </url>
+  <url>
+    <loc>https://masmena.com/ar-social-media</loc>
+    <lastmod>2026-11-30</lastmod>
+  </url>
+  <url>
+    <loc>https://masmena.com/ar-seo-geo</loc>
+    <lastmod>2026-11-30</lastmod>
+  </url>
+  <url>
+    <loc>https://masmena.com/ar-ecommerce-shopify</loc>
+    <lastmod>2026-11-30</lastmod>
+  </url>
+  <url>
+    <loc>https://masmena.com/ar-experiential-marketing</loc>
+    <lastmod>2026-11-30</lastmod>
+  </url>
 </urlset>
