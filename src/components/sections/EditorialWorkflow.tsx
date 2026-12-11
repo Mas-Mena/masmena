@@ -141,7 +141,7 @@ const EditorialWorkflow: React.FC = () => {
                   </div>
                   <div className="py-8 flex flex-col gap-6 items-center">
                     <div className="relative">
-                      <img src="https://i.pravatar.cc/100?img=32" className="w-11 h-11 border border-white/20 object-cover p-[2px]" alt="" />
+                      <div className="w-11 h-11 border border-white/20 bg-zinc-900 flex items-center justify-center text-[12px] font-bold text-white/70" aria-hidden="true">MM</div>
                       <div className="absolute bottom-0 right-0 w-3 h-3 bg-[#4ade80] border-2 border-[#0d0d0d] rounded-full"></div>
                     </div>
                   </div>
@@ -159,8 +159,8 @@ const EditorialWorkflow: React.FC = () => {
                     </div>
                     {/* Avatars Stack */}
                     <div className="flex -space-x-2 sm:-space-x-2.5 scale-90 sm:scale-100 origin-right">
-                      {[11, 12, 13, 14].map(id => (
-                        <img key={id} src={`https://i.pravatar.cc/100?img=${id}`} className="w-6 h-6 sm:w-7 sm:h-7 rounded-full border-[2px] border-[#0a0a0a]" alt=""/>
+                      {['Y', 'R', 'S', 'L'].map(letter => (
+                        <div key={letter} aria-hidden="true" className="w-6 h-6 sm:w-7 sm:h-7 rounded-full border-[2px] border-[#0a0a0a] bg-zinc-700 flex items-center justify-center text-[9px] sm:text-[10px] font-bold text-white/80">{letter}</div>
                       ))}
                       <div className="w-6 h-6 sm:w-7 sm:h-7 rounded-full border-[2px] border-[#0a0a0a] bg-zinc-800 flex items-center justify-center text-[9px] sm:text-[10px] font-bold text-white/60">+6</div>
                     </div>

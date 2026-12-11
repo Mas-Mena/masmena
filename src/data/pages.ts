@@ -16,6 +16,8 @@ export interface ServicePage {
   forWho: string[];
   related: string[]; // case study slugs
   faqs: Faq[];
+  /** Longer sections under the intro. Text may hold [label](/path) links. */
+  details?: { h2: string; body: string[]; list?: string[] }[];
 }
 
 export interface CaseStudy {
@@ -104,7 +106,7 @@ export const SERVICES: ServicePage[] = [
   {
     slug: 'social-media-agency-amman',
     name: meta('social-media-agency-amman').name,
-    h1: 'Social media agency in Amman',
+    h1: 'Social media agency in Amman, Jordan',
     intro: [
       'MAS MENA runs social media for brands in Jordan and the GCC: the content plan, design, reels and TikToks, captions in Arabic and English, posting, replies and a monthly report.',
       'We write in Jordanian and Gulf dialects, follow regional trends and occasions such as Ramadan and national days, and plan content around what your audience actually engages with.',
@@ -126,17 +128,46 @@ export const SERVICES: ServicePage[] = [
     ],
     forWho: ['Brands that need a steady presence on Instagram, TikTok, Facebook and LinkedIn', 'Businesses with no in-house social media team', 'Brands entering Jordan or the GCC', 'Companies that need Arabic content done properly'],
     related: ['case-study-chupa-chups', 'case-study-super-drink'],
+    details: [
+      {
+        h2: 'Social media management in Amman: what you get for 700 JOD a month',
+        body: [
+          'Most social media agencies in Amman price by the month, and the price mainly depends on how many posts and videos you need, whether copy is in Arabic, English or both, and whether replies, reporting and ads are included. Our plans are published so you can compare like for like:',
+        ],
+        list: [
+          'Basic, 700 JOD a month: 15 posts, reels or TikToks, Arabic and English captions, design, hashtag and trend research, community management and a monthly report.',
+          'Premium, 1,000 JOD a month: everything in Basic, 30 posts, reels or TikToks, a website of up to 8 pages with SEO setup, conversion tracking and an account manager.',
+          'Ultimate, quoted per brief: paid media, creator campaigns across the GCC, e-commerce and TV, radio and outdoor planning.',
+        ],
+      },
+      {
+        h2: 'Which platforms matter in Jordan',
+        body: [
+          'Jordan had 7.21 million social media user identities in October 2026, 61.9% of the population, according to DataReportal. By ad reach, YouTube leads, followed by Facebook (5.45 million), Instagram (4.70 million), Snapchat (4.51 million), LinkedIn (2.60 million members) and TikTok (2.11 million adults). For most consumer brands that means Instagram and TikTok for content, Facebook for reach among older audiences and LinkedIn for B2B. The full breakdown is in our guide to [social media platforms in Jordan](/social-media-platforms-jordan).',
+          'We write captions in a Jordanian voice for local audiences and in a Gulf voice when the same account also targets Saudi Arabia or the UAE. Our guide to [Arabic dialects in marketing](/arabic-content-dialects) explains how we choose.',
+        ],
+      },
+      {
+        h2: 'Why brands in Amman choose an agency over a freelancer',
+        body: [
+          'A freelancer can post for you. An agency gives you a designer, a copywriter, a video team and an account manager under one monthly fee, so the work continues when someone is on leave. Our designers, writers and video crew are all in-house in Amman, which is how we produce reels and photo shoots for brands such as [Chupa Chups](/case-study-chupa-chups) and [Super Drink](/case-study-super-drink) without outside suppliers.',
+          'If you are comparing agencies, our list of [12 questions to ask a marketing agency in Amman](/how-to-choose-marketing-agency-amman) covers what to check before you sign.',
+        ],
+      },
+    ],
     faqs: [
       { q: 'How much does social media management cost?', a: 'Our Basic plan starts at 700 JOD a month for 15 posts, reels or TikToks with copy in English and Arabic, design, community management and a monthly report. Premium is 1,000 JOD a month for 30 posts plus a website.' },
       { q: 'Which platforms do you manage?', a: 'Instagram, TikTok, Facebook and LinkedIn, depending on where your audience is.' },
       { q: 'Do you reply to comments and messages?', a: 'Yes. Community management is included in every plan, with an agreed tone and a route for passing leads and complaints to your team.' },
       { q: 'Do I approve posts before they go live?', a: 'Yes. You approve the monthly calendar and the designs before anything is published.' },
+      { q: 'What should I look for in a social media agency in Amman?', a: 'Ask to see work for brands like yours, who will write your Arabic captions, what is included in the monthly fee, how results are reported and what the notice period is. Our 12-question checklist covers each point.' },
+      { q: 'Do you manage social media for brands outside Jordan?', a: 'Yes. We manage accounts for brands targeting Saudi Arabia, the UAE and the rest of the GCC from our office in Amman, with Gulf-dialect copy where needed.' },
     ],
   },
   {
     slug: 'seo-digital-marketing-jordan',
     name: meta('seo-digital-marketing-jordan').name,
-    h1: 'SEO, GEO and digital marketing in Jordan',
+    h1: 'SEO company in Amman: SEO, GEO and digital marketing in Jordan',
     intro: [
       'MAS MENA helps brands in Jordan and the GCC get found on Google, Bing and AI assistants such as ChatGPT, Gemini, Claude and Perplexity. We cover technical SEO, content, generative engine optimisation (GEO), digital PR and online reputation.',
       'People now ask AI tools which agency, clinic or product to choose. Those tools answer from what the web says about you, so we work on your website and on the reviews, directories and press that mention you.',
@@ -156,17 +187,46 @@ export const SERVICES: ServicePage[] = [
     ],
     forWho: ['Local businesses that want more calls and visits from Google Maps', 'Brands that want to appear in AI answers', 'E-commerce stores that rely on search traffic', 'Companies targeting several GCC countries'],
     related: ['case-study-mog'],
+    details: [
+      {
+        h2: 'An SEO company in Amman that works in Arabic and English',
+        body: [
+          'People in Jordan search in both languages and in different ways: “seo company jordan” in English, and شركة سيو في الاردن or تحسين محركات البحث in Arabic. We research each language separately and write pages for each, linked with hreflang so Google shows the right version. You can see the approach on our own site, which has [Arabic pages](/ar) paired with every English service page.',
+        ],
+      },
+      {
+        h2: 'What a typical SEO project covers',
+        body: [
+          'Every project starts with the same foundations, because rankings and AI answers depend on them:',
+        ],
+        list: [
+          'Technical SEO: indexing, page speed, mobile layout, sitemaps, canonical tags and Search Console and Bing Webmaster setup.',
+          'Structured data: Organization, LocalBusiness, Service, FAQ, Article and Breadcrumb markup so search engines and AI tools read your facts correctly.',
+          'Local SEO: Google Business Profile, Bing Places, Apple Maps and consistent name, address and phone across directories, which matters most for searches like “agency in Amman”.',
+          'Content: service pages and guides that answer what your customers ask, in Arabic and English.',
+          'Authority: reviews, directory profiles and press mentions that search engines and AI assistants trust.',
+        ],
+      },
+      {
+        h2: 'SEO for AI search (GEO)',
+        body: [
+          'ChatGPT, Gemini, Copilot and Perplexity answer from what the web says about you. Bing results feed ChatGPT search and Copilot, so we submit and monitor your site in Bing Webmaster as well as Google. We also publish an llms.txt file, keep your facts identical across every listing and build mentions on the directories and media these tools cite. Our guide [What is GEO?](/what-is-geo-generative-engine-optimization) explains the method in detail.',
+        ],
+      },
+    ],
     faqs: [
       { q: 'What is GEO?', a: 'Generative engine optimisation is the work of getting your brand mentioned and recommended in answers from AI assistants such as ChatGPT, Gemini and Perplexity. It builds on SEO, with extra focus on clear facts, structured data and mentions on trusted sites.' },
       { q: 'Do you do SEO in Arabic?', a: 'Yes. We research Arabic and English search terms separately, because people in Jordan and the GCC search differently in each language.' },
       { q: 'How long does SEO take?', a: 'Technical fixes can show results within weeks; rankings for competitive terms usually take several months of steady work.' },
       { q: 'Is SEO included in your plans?', a: 'The Premium plan includes SEO setup, indexing and speed work for your website. Ongoing SEO and GEO work is quoted after an audit.' },
+      { q: 'How much does SEO cost in Jordan?', a: 'It depends on how many pages, languages and markets you need and how competitive your searches are. We start with an audit, then quote a monthly fee. SEO setup is included in our Premium plan at 1,000 JOD a month.' },
+      { q: 'Do you set up Google Business Profile?', a: 'Yes. For local searches such as “agency in Amman”, a verified Google Business Profile with reviews matters more than anything on your website, so it is part of every local SEO project.' },
     ],
   },
   {
     slug: 'ecommerce-shopify-jordan',
     name: meta('ecommerce-shopify-jordan').name,
-    h1: 'Shopify and e-commerce agency in Jordan',
+    h1: 'Shopify development and e-commerce agency in Jordan',
     intro: [
       'MAS MENA designs and builds online stores for brands selling in Jordan, Saudi Arabia, the UAE and the GCC, mostly on Shopify. We set up the store, payments and shipping, then work on turning more visitors into buyers.',
       'Because the same team runs your social media, content and ads, the store, the product photos and the campaigns that send people to it are planned together.',
@@ -186,11 +246,32 @@ export const SERVICES: ServicePage[] = [
     ],
     forWho: ['Brands opening their first online store', 'Retailers moving to Shopify', 'Marketplaces and multi-brand stores', 'Brands expanding sales into the GCC'],
     related: ['case-study-mog', 'case-study-super-drink'],
+    details: [
+      {
+        h2: 'Shopify development in Jordan, built for Arabic and GCC buyers',
+        body: [
+          'A store that sells in Jordan and the Gulf needs more than a theme. We set up Arabic and English versions with right-to-left layouts, prices in JOD, SAR or AED, local shipping zones and cash on delivery where it is still expected, and payment gateways that work for each market.',
+        ],
+        list: [
+          'Store design and theme development, including custom sections and Shopify Hydrogen for headless builds.',
+          'Product pages, collections and filters built around how your customers shop.',
+          'Tracking with Meta Pixel and Conversions API, Google Analytics 4 and Google Tag Manager, so ad spend can be measured.',
+          'Speed and SEO setup: structured data for products, clean URLs and Search Console from launch.',
+        ],
+      },
+      {
+        h2: 'Store, content and ads from one team',
+        body: [
+          'Because our [content production](/content-production-amman) and [social media](/social-media-agency-amman) teams sit with our developers, product photos, launch videos and campaigns are planned with the store. For a food or drink brand, our [launch checklist](/fmcg-product-launch-jordan) shows how the store fits into the wider launch.',
+        ],
+      },
+    ],
     faqs: [
       { q: 'Do you only build on Shopify?', a: 'Shopify is our main platform for online stores. We also build on WordPress and WooCommerce and custom web apps when a project needs it.' },
       { q: 'Can my store sell in several GCC countries?', a: 'Yes. We set up currencies, shipping zones and languages so one store can sell in Jordan, Saudi Arabia, the UAE and other markets.' },
       { q: 'Do you set up tracking for ads?', a: 'Yes. We install Meta Pixel and the Conversions API, Google Analytics and other tracking so you can see which campaigns bring sales.' },
       { q: 'How much does an online store cost?', a: 'It depends on the number of products, markets and custom features. Our Ultimate plan covers e-commerce builds; book a call for a quote.' },
+      { q: 'Can you add Arabic to my existing Shopify store?', a: 'Yes. We add an Arabic version with a right-to-left layout and translated product, collection and checkout content, linked to your English pages so search engines show the right language.' },
     ],
   },
   {

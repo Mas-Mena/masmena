@@ -2,7 +2,7 @@ import React from 'react';
 import { ArrowUpRight } from 'lucide-react';
 import { ROUTES, SERVICES, caseBySlug, type ServicePage as Service } from '../../data/pages';
 import { ARTICLES } from '../../data/articles';
-import { Breadcrumb, JsonLd, Label, PageCta, PageShell, SITE, breadcrumbLd, faqLd, usePageMeta } from './PageParts';
+import { Breadcrumb, JsonLd, Label, PageCta, PageShell, SITE, breadcrumbLd, faqLd, usePageMeta, Rich } from './PageParts';
 
 const ServicePage: React.FC<{ service: Service }> = ({ service: s }) => {
   const meta = ROUTES.services.find((r) => r.slug === s.slug)!;
@@ -57,6 +57,25 @@ const ServicePage: React.FC<{ service: Service }> = ({ service: s }) => {
           <img src={s.image.src} alt={s.image.alt} width={s.image.w} height={s.image.h} className="w-full h-auto border border-white/5" fetchPriority="high" />
         </div>
       </div>
+
+      {/* Longer sections */}
+      {s.details?.map((d, i) => (
+        <section key={d.h2} className="mt-24 md:mt-32 grid grid-cols-1 lg:grid-cols-12 gap-10" aria-labelledby={`detail-${i}`}>
+          <h2 id={`detail-${i}`} className="lg:col-span-5 font-display text-[30px] md:text-[42px] font-medium tracking-tight leading-[1.1]">{d.h2}</h2>
+          <div className="lg:col-span-7">
+            {d.body.map((b, j) => (
+              <p key={j} className="text-[var(--text-secondary)] text-[16px] md:text-[17px] leading-[1.75] mb-6 max-w-[680px]"><Rich text={b} /></p>
+            ))}
+            {d.list && (
+              <ul className="border-t border-[var(--border-color)] max-w-[680px]">
+                {d.list.map((l) => (
+                  <li key={l} className="py-4 border-b border-[var(--border-color)] text-[15px] leading-relaxed"><Rich text={l} /></li>
+                ))}
+              </ul>
+            )}
+          </div>
+        </section>
+      ))}
 
       {/* What's included */}
       <section className="mt-24 md:mt-32" aria-labelledby="included-h">

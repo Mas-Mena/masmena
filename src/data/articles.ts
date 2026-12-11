@@ -55,7 +55,7 @@ export const ARTICLES: Article[] = [
         { p: 'Prices are in Jordanian dinars. Influencer fees, large video shoots and advertising budgets are quoted separately because they change from campaign to campaign.' },
       ] },
       { h2: 'In-house, freelancer or agency?', blocks: [
-        { p: 'A full-time social media employee gives you someone in the office, but one person rarely covers strategy, design, video, Arabic and English copy and reporting equally well. A freelancer can be cheaper for a single skill. An agency costs more than a freelancer but gives you a team: strategist, designers, video crew, copywriters and an account manager under one monthly fee.' },
+        { p: 'A full-time social media employee gives you someone in the office, but one person rarely covers strategy, design, video, Arabic and English copy and reporting equally well. A freelancer can be cheaper for a single skill. An agency costs more than a freelancer but gives you a team: strategist, designers, video crew, copywriters and an account manager under one monthly fee. See what is included in our [social media management in Amman](/social-media-agency-amman).' },
         { p: 'A practical test: list everything you need each month, then ask each option to price that exact list.' },
       ] },
       { h2: 'How to compare quotes', blocks: [
@@ -184,7 +184,7 @@ export const ARTICLES: Article[] = [
     image: { src: P + 'slider-4.webp', alt: 'A digital campaign banner designed by MAS MENA', w: 1200, h: 675 },
     sections: [
       { h2: 'How AI assistants decide what to recommend', blocks: [
-        { p: 'When someone asks an AI assistant “which marketing agency in Amman should I use?”, the answer is built from pages the tool has read or searches in real time. Brands that are described clearly and consistently across many trusted pages are more likely to be named. Brands that only describe themselves on their own homepage, in vague slogans, are easy to skip.' },
+        { p: 'When someone asks an AI assistant “which marketing agency in Amman should I use?”, the answer is built from pages the tool has read or searches in real time. Brands that are described clearly and consistently across many trusted pages are more likely to be named. Brands that only describe themselves on their own homepage, in vague slogans, are easy to skip. This is the work our [SEO and GEO team in Amman](/seo-digital-marketing-jordan) does for brands in Jordan and the GCC.' },
       ] },
       { h2: 'GEO checklist for your website', blocks: [
         { ol: [
@@ -387,7 +387,7 @@ export const ARTICLES: Article[] = [
         ] },
       ] },
       { h2: 'Examples from MAS MENA', blocks: [
-        { p: 'MAS MENA built the full brand for Super Drink, from identity and cans to merchandise, branded vehicles and a website; produced a TV commercial for Wild Tiger energy drink; and created a 3D product video for Chupa Chups Sparkling.' },
+        { p: 'MAS MENA built the [full brand for Super Drink](/case-study-super-drink), from identity and cans to merchandise, branded vehicles and a website; produced a [TV commercial for Wild Tiger](/case-study-wild-tiger) energy drink; and created a [3D product video for Chupa Chups Sparkling](/case-study-chupa-chups). If your launch includes an online store, see our [Shopify development work in Jordan](/ecommerce-shopify-jordan).' },
       ] },
     ],
     faqs: [

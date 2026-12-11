@@ -150,3 +150,22 @@ export const PageShell: React.FC<{ children: React.ReactNode }> = ({ children })
     <SiteFooter />
   </div>
 );
+
+/** Renders text that may contain [label](/path) links. */
+export const Rich: React.FC<{ text: string }> = ({ text }) => {
+  const parts = text.split(/(\[[^\]]+\]\([^)]+\))/g);
+  return (
+    <>
+      {parts.map((part, i) => {
+        const m = part.match(/^\[([^\]]+)\]\(([^)]+)\)$/);
+        return m ? (
+          <a key={i} href={m[2]} className="text-[var(--text-primary)] underline underline-offset-4 decoration-[var(--accent-color)] hover:text-[var(--accent-color)] transition-colors">
+            {m[1]}
+          </a>
+        ) : (
+          <React.Fragment key={i}>{part}</React.Fragment>
+        );
+      })}
+    </>
+  );
+};

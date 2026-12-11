@@ -2,12 +2,12 @@ import React from 'react';
 import { ArrowUpRight } from 'lucide-react';
 import { ARTICLES, ARTICLE_ROUTES, articleBySlug, type Article, type Block } from '../../data/articles';
 import { serviceBySlug } from '../../data/pages';
-import { Breadcrumb, JsonLd, Label, PageCta, PageShell, SITE, breadcrumbLd, faqLd, usePageMeta } from './PageParts';
+import { Breadcrumb, JsonLd, Label, PageCta, PageShell, SITE, breadcrumbLd, faqLd, usePageMeta, Rich } from './PageParts';
 
 const fmt = (iso: string) => new Date(iso + 'T00:00:00Z').toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' });
 
 const BlockView: React.FC<{ b: Block }> = ({ b }) => {
-  if ('p' in b) return <p className="text-[var(--text-secondary)] text-[16px] md:text-[17px] leading-[1.75] mb-6">{b.p}</p>;
+  if ('p' in b) return <p className="text-[var(--text-secondary)] text-[16px] md:text-[17px] leading-[1.75] mb-6"><Rich text={b.p} /></p>;
   if ('ul' in b)
     return (
       <ul className="mb-8 space-y-3">

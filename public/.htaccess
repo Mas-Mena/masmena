@@ -1,6 +1,10 @@
 <IfModule mod_rewrite.c>
   RewriteEngine On
   RewriteBase /
+
+  # One address for the site: www goes to https://masmena.com (avoids duplicate pages in Google)
+  RewriteCond %{HTTP_HOST} ^www\.masmena\.com$ [NC]
+  RewriteRule ^(.*)$ https://masmena.com/$1 [R=301,L]
   RewriteRule ^index\.html$ - [L]
 
   # Drop trailing slashes on prerendered pages (/work/ -> /work)
@@ -11,8 +15,7 @@
   RewriteCond %{REQUEST_FILENAME}.html -f
   RewriteRule ^(.+)$ $1.html [L]
 
-  # Everything else falls back to the app
-  RewriteCond %{REQUEST_FILENAME} !-f
-  RewriteCond %{REQUEST_FILENAME} !-d
-  RewriteRule . /index.html [L]
 </IfModule>
+
+# Unknown addresses get a real 404 (not a copy of the homepage)
+ErrorDocument 404 /404.html

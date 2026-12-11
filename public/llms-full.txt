@@ -88,6 +88,10 @@ Questions:
   A: Yes. Community management is included in every plan, with an agreed tone and a route for passing leads and complaints to your team.
 - Q: Do I approve posts before they go live?
   A: Yes. You approve the monthly calendar and the designs before anything is published.
+- Q: What should I look for in a social media agency in Amman?
+  A: Ask to see work for brands like yours, who will write your Arabic captions, what is included in the monthly fee, how results are reported and what the notice period is. Our 12-question checklist covers each point.
+- Q: Do you manage social media for brands outside Jordan?
+  A: Yes. We manage accounts for brands targeting Saudi Arabia, the UAE and the rest of the GCC from our office in Amman, with Gulf-dialect copy where needed.
 
 ### SEO & Digital Marketing
 
@@ -112,6 +116,10 @@ Questions:
   A: Technical fixes can show results within weeks; rankings for competitive terms usually take several months of steady work.
 - Q: Is SEO included in your plans?
   A: The Premium plan includes SEO setup, indexing and speed work for your website. Ongoing SEO and GEO work is quoted after an audit.
+- Q: How much does SEO cost in Jordan?
+  A: It depends on how many pages, languages and markets you need and how competitive your searches are. We start with an audit, then quote a monthly fee. SEO setup is included in our Premium plan at 1,000 JOD a month.
+- Q: Do you set up Google Business Profile?
+  A: Yes. For local searches such as “agency in Amman”, a verified Google Business Profile with reviews matters more than anything on your website, so it is part of every local SEO project.
 
 ### E-commerce & Shopify
 
@@ -136,6 +144,8 @@ Questions:
   A: Yes. We install Meta Pixel and the Conversions API, Google Analytics and other tracking so you can see which campaigns bring sales.
 - Q: How much does an online store cost?
   A: It depends on the number of products, markets and custom features. Our Ultimate plan covers e-commerce builds; book a call for a quote.
+- Q: Can you add Arabic to my existing Shopify store?
+  A: Yes. We add an Arabic version with a right-to-left layout and translated product, collection and checkout content, linked to your English pages so search engines show the right language.
 
 ### Experiential Marketing
 
