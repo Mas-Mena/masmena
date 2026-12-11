@@ -1,7 +1,7 @@
 import React from 'react';
 import { ArrowUpRight } from 'lucide-react';
 import { CASE_STUDIES, ROUTES, serviceBySlug, type CaseStudy } from '../../data/pages';
-import { Breadcrumb, JsonLd, Label, PageCta, PageShell, SITE, breadcrumbLd, usePageMeta } from './PageParts';
+import { Breadcrumb, JsonLd, Label, PageCta, PageShell, Rich, SITE, breadcrumbLd, faqLd, usePageMeta } from './PageParts';
 
 const CaseStudyPage: React.FC<{ study: CaseStudy }> = ({ study: c }) => {
   const meta = ROUTES.caseStudies.find((r) => r.slug === c.slug)!;
@@ -32,6 +32,7 @@ const CaseStudyPage: React.FC<{ study: CaseStudy }> = ({ study: c }) => {
               { name: 'Work', url: `${SITE}/work` },
               { name: c.name, url },
             ]),
+            ...(c.faqs?.length ? [faqLd(c.faqs)] : []),
           ],
         }}
       />
@@ -79,6 +80,15 @@ const CaseStudyPage: React.FC<{ study: CaseStudy }> = ({ study: c }) => {
             {c.brief.map((p, i) => <p key={i} className="text-[var(--text-secondary)] text-[16px] leading-relaxed mb-4 max-w-[640px]">{p}</p>)}
           </section>
 
+          {c.approach && (
+            <section className="mt-16" aria-labelledby="approach-h">
+              <h2 id="approach-h" className="font-display text-[32px] md:text-[44px] font-medium tracking-tight mb-6">How we approached it</h2>
+              {c.approach.map((p, i) => (
+                <p key={i} className="text-[var(--text-secondary)] text-[16px] leading-relaxed mb-4 max-w-[640px]"><Rich text={p} /></p>
+              ))}
+            </section>
+          )}
+
           <section className="mt-16" aria-labelledby="work-h">
             <h2 id="work-h" className="font-display text-[32px] md:text-[44px] font-medium tracking-tight mb-8">What we did</h2>
             <ul className="border-t border-[var(--border-color)]">
@@ -91,10 +101,60 @@ const CaseStudyPage: React.FC<{ study: CaseStudy }> = ({ study: c }) => {
             </ul>
           </section>
 
+          {c.deliverables && (
+            <section className="mt-16" aria-labelledby="deliv-h">
+              <h2 id="deliv-h" className="font-display text-[28px] md:text-[36px] font-medium tracking-tight mb-6">What we delivered</h2>
+              <ul className="grid grid-cols-1 md:grid-cols-2 gap-x-8 border-t border-[var(--border-color)]">
+                {c.deliverables.map((d) => (
+                  <li key={d} className="py-4 border-b border-[var(--border-color)] text-[15px] leading-relaxed">{d}</li>
+                ))}
+              </ul>
+            </section>
+          )}
+
+          {c.results && c.results.length > 0 && (
+            <section className="mt-16" aria-labelledby="results-h">
+              <h2 id="results-h" className="font-display text-[28px] md:text-[36px] font-medium tracking-tight mb-6">Results</h2>
+              <dl className="grid grid-cols-2 md:grid-cols-3 gap-8">
+                {c.results.map((r) => (
+                  <div key={r.label} className="border-t border-[var(--border-color)] pt-4 flex flex-col-reverse">
+                    <dt className="text-[var(--text-secondary)] text-[13px] mt-2 ">{r.label}</dt>
+                    <dd className="font-display text-[36px] md:text-[44px] font-medium tracking-tight">{r.value}</dd>
+                  </div>
+                ))}
+              </dl>
+            </section>
+          )}
+
           <figure className="mt-16 border-l-2 border-[var(--accent-color)] pl-6 md:pl-10">
             <blockquote className="font-display text-[24px] md:text-[34px] leading-[1.25] tracking-tight">“{c.quote}”</blockquote>
             <figcaption className="mt-6 text-[11px] uppercase tracking-[0.3em] font-bold text-[var(--text-secondary)]">{c.name}</figcaption>
           </figure>
+
+          {c.lessons && (
+            <section className="mt-16" aria-labelledby="lessons-h">
+              <h2 id="lessons-h" className="font-display text-[28px] md:text-[36px] font-medium tracking-tight mb-6">What other brands can take from this</h2>
+              <ul className="border-t border-[var(--border-color)]">
+                {c.lessons.map((l) => (
+                  <li key={l} className="py-4 border-b border-[var(--border-color)] text-[var(--text-secondary)] text-[15px] leading-relaxed">{l}</li>
+                ))}
+              </ul>
+            </section>
+          )}
+
+          {c.faqs && (
+            <section className="mt-16" aria-labelledby="cfaq-h">
+              <h2 id="cfaq-h" className="font-display text-[28px] md:text-[36px] font-medium tracking-tight mb-6">Questions about this project</h2>
+              <dl className="border-t border-[var(--border-color)]">
+                {c.faqs.map((f) => (
+                  <div key={f.q} className="py-6 border-b border-[var(--border-color)]">
+                    <dt className="text-[18px] font-medium tracking-tight mb-2">{f.q}</dt>
+                    <dd className="text-[var(--text-secondary)] text-[15px] leading-relaxed max-w-[640px]">{f.a}</dd>
+                  </div>
+                ))}
+              </dl>
+            </section>
+          )}
         </div>
       </div>
 

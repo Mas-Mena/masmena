@@ -33,6 +33,15 @@ export interface CaseStudy {
   work: { title: string; text: string }[];
   quote: string;
   video?: { src: string; poster: string; label: string };
+  /** How the project was approached. Text may hold [label](/path) links. */
+  approach?: string[];
+  /** What was handed over to the client. */
+  deliverables?: string[];
+  /** Measured results. Only real, client-approved figures go here; the section is hidden when empty. */
+  results?: { value: string; label: string }[];
+  /** What other brands can take from this project. */
+  lessons?: string[];
+  faqs?: Faq[];
 }
 
 const P = 'images/pages/';
@@ -330,6 +339,28 @@ export const CASE_STUDIES: CaseStudy[] = [
       { title: 'Merchandise and vehicles', text: 'Tote bags, wristbands, stationery and branded cars and vans for on-ground visibility.' },
       { title: 'Website and photography', text: 'A website and product and lifestyle photography for launch and social media.' },
     ],
+    approach: [
+      'We started from the shelf. A canned drink is usually chosen in a few seconds, next to dozens of competitors, so the identity had to read from a distance and still look good up close on a phone screen. We built one system — logo, colour palette and type — and gave each flavour its own colour inside it, so the range looks like a family on the shelf while every can is easy to tell apart.',
+      'From there the same system was carried onto everything people see around the product: tote bags, wristbands, stationery, a branded van and cars, and a website. Our photographers shot the cans in the studio and in lifestyle settings, so the launch had ready-made images for the website, [social media](/social-media-agency-amman) and print from day one.',
+      'Because identity, packaging, merchandise, vehicles, web and photography were all handled by one team in Amman, nothing had to be re-briefed between suppliers, and every piece followed the same rules. This is the way we usually run an [FMCG product launch in Jordan](/fmcg-product-launch-jordan).',
+    ],
+    deliverables: [
+      'Logo, colour palette and typography system',
+      'Can designs for each flavour in the range',
+      'Merchandise: tote bags, wristbands and stationery',
+      'Branded van and car wraps',
+      'Website design',
+      'Studio product photography and lifestyle photography',
+    ],
+    lessons: [
+      'Design the system before the first can: a flexible palette saves work every time a new flavour is added.',
+      'Plan photography with the packaging, so launch content is ready the day the product reaches shelves.',
+      'Vehicles and merchandise are cheap, visible media in Amman when they follow the same identity as the product.',
+    ],
+    faqs: [
+      { q: 'What did MAS MENA do for Super Drink?', a: 'MAS MENA created the full Super Drink brand: the visual identity, can designs for each flavour, merchandise, branded vehicles, the website and product and lifestyle photography.' },
+      { q: 'Can MAS MENA design packaging for a new drink brand?', a: 'Yes. We design identities and packaging for food and drink brands in Jordan and the GCC, and can also produce the photography, website and launch campaign.' },
+    ],
     quote: 'We chose the amazing team at MAS to elevate Super’s visual identity, and they exceeded all our expectations! Their creativity and eye for detail gave our products a massive competitive edge. We couldn’t be happier with the results.',
   },
   {
@@ -352,6 +383,27 @@ export const CASE_STUDIES: CaseStudy[] = [
       { title: 'Web development', text: 'The marketplace website and app screens, designed around browsing and buying fashion on a phone.' },
       { title: 'Marketing', text: 'Launch campaigns and fashion content with models to build the first audience.' },
     ],
+    approach: [
+      'MOG had no existing brand to work from, so the first job was deciding what kind of marketplace it should feel like: a place for fashion-led shoppers browsing on their phones, with room for many sellers under one name. We built the identity — name treatment, logo, typography and a visual system — so the platform stays recognisable while each seller’s products take centre stage.',
+      'The website and app screens were designed mobile-first, around browsing, saving and buying fashion. Our development team built the marketplace website, and the same team that designed it produced the launch campaign, so the brand, the product and the marketing matched from the first day. You can see how we approach store builds on our [e-commerce and Shopify page](/ecommerce-shopify-jordan).',
+      'For launch we shot fashion content with models, styled in the brand’s look, and used it across social media and [creator campaigns](/influencer-marketing-jordan) to bring in the first shoppers.',
+    ],
+    deliverables: [
+      'Brand identity: name treatment, logo, typography and visual system',
+      'Marketplace website design and development',
+      'App screen designs for mobile shopping',
+      'Fashion photography with models',
+      'Launch marketing campaign and social media content',
+    ],
+    lessons: [
+      'For a marketplace, the brand should frame the sellers’ products rather than compete with them.',
+      'Design for the phone first: most fashion browsing in Jordan and the GCC happens on mobile.',
+      'When one team builds the brand, the site and the launch campaign, the first impression is consistent everywhere.',
+    ],
+    faqs: [
+      { q: 'What did MAS MENA do for MOG?', a: 'MAS MENA built MOG from scratch: the brand identity, the marketplace website and app screens, and the launch marketing with fashion content.' },
+      { q: 'Does MAS MENA build marketplaces and online stores?', a: 'Yes. We design and build online stores and marketplaces, mostly on Shopify, and can run the branding and launch marketing in the same project.' },
+    ],
     quote: 'Building a unique marketplace like MOG from scratch was a massive challenge, but the team at MAS handled it flawlessly! They managed all our branding, marketing, and web development, bringing our vision to life perfectly.',
   },
   {
@@ -369,6 +421,26 @@ export const CASE_STUDIES: CaseStudy[] = [
     work: [
       { title: 'TV commercial', text: 'Concept, casting, shoot and edit of the Wild Tiger commercial, with Arabic branding for the local market.' },
       { title: 'ASMR film', text: 'A close-up sensory film of the drink for social media.' },
+    ],
+    approach: [
+      'An energy drink commercial has to feel fast and physical, and it has to work on TV and in a phone feed. We wrote the concept around the energy of the brand, then handled casting, the shoot and the edit in-house in Amman, with Arabic branding so the film speaks to the local market.',
+      'The brief came with tight requirements and a fixed deadline. Keeping concept, production and post-production with one team meant decisions were made quickly and the commercial was delivered on time, as the client notes in their testimonial.',
+      'Alongside the commercial we produced an ASMR film: close-up sound and visuals of the can opening and the drink pouring, made for social media where short, sensory clips hold attention. Both films came from the same production, which is how we usually plan [video and content production](/content-production-amman) to get more out of a shoot day.',
+    ],
+    deliverables: [
+      'TV commercial: concept, casting, shoot and edit',
+      'Versions for TV and online',
+      'ASMR social media film',
+      'Arabic branding for the Jordanian market',
+    ],
+    lessons: [
+      'Plan the social cut-downs before the shoot, so one production day gives both the TV film and the social content.',
+      'Sensory formats such as ASMR suit drinks well, because sound and close-ups sell the product without words.',
+      'A single team for concept, shoot and edit is the most reliable way to hit a fixed launch date.',
+    ],
+    faqs: [
+      { q: 'Who made the Wild Tiger TV commercial?', a: 'MAS MENA, a marketing agency in Amman, produced the Wild Tiger energy drink TV commercial, from concept and casting to the shoot and edit, plus an ASMR film for social media.' },
+      { q: 'Does MAS MENA produce TV commercials in Jordan?', a: 'Yes. We produce TV commercials and online films in Amman, including concept, casting, filming and editing, with Arabic and English versions.' },
     ],
     quote: 'We sincerely thank MAS Marketing Agency for their outstanding work on the Wild Tiger TVC. Their professionalism, creativity, and production quality truly stood out, delivering everything on time despite tight requirements. We highly appreciate their effort and look forward to future collaborations.',
     video: { src: 'videos/wild-tiger.mp4', poster: 'videos/wild-tiger-poster.webp', label: 'Wild Tiger TV commercial' },
@@ -390,6 +462,25 @@ export const CASE_STUDIES: CaseStudy[] = [
     work: [
       { title: '3D product video', text: 'An animated video of the cans, fruit and ice, made in 3D so every frame matches the brand’s colours.' },
       { title: 'Social media content', text: 'Posts and visuals for the brand’s social channels in Jordan.' },
+    ],
+    approach: [
+      'Chupa Chups is known for being playful and colourful, and the sparkling drinks needed video that carried that spirit while making the flavours look refreshing. Instead of a live-action shoot, we chose 3D: it let us control every frame — the cans, the fruit, the ice and the splash — and keep every colour exactly on brand.',
+      'The 3D product video was made for social media and ads, where the first seconds decide whether someone keeps watching. Alongside it we designed posts and visuals for the brand’s social channels in Jordan, such as the “Taste the Splash” post, so the video and the feed told the same story.',
+      'This is the kind of project where our [content production](/content-production-amman) and [social media](/social-media-agency-amman) teams work as one: the same visual assets feed the video, the posts and the ads.',
+    ],
+    deliverables: [
+      '3D animated product video of the Chupa Chups Sparkling range',
+      'Social media posts and visuals for Jordan, including “Taste the Splash”',
+      'Formats for social feeds and ads',
+    ],
+    lessons: [
+      '3D gives full control over colour and motion, which suits brands with strict visual rules.',
+      'A product video works harder when the social feed uses the same visuals around it.',
+      'Show the flavour: fruit, ice and movement tell people what the drink tastes like before they try it.',
+    ],
+    faqs: [
+      { q: 'Who made the Chupa Chups Sparkling 3D video?', a: 'MAS MENA, a marketing agency in Amman, created the 3D product video and social media content for Chupa Chups Sparkling drinks in Jordan.' },
+      { q: 'Does MAS MENA make 3D product videos?', a: 'Yes. We make 3D product videos for food, drink and consumer brands when a product needs effects or control that a live shoot cannot give.' },
     ],
     quote: 'Great work on the 3D video for Chupa Chups sparkling drinks! The video perfectly captured the brand’s fun, vibrant, and refreshing spirit in a creative way. We appreciate the smooth collaboration and the effort put into delivering such a strong result.',
     video: { src: 'videos/chupa-chups.mp4', poster: 'videos/chupa-chups-poster.webp', label: 'Chupa Chups Sparkling 3D video' },

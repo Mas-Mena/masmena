@@ -4,6 +4,34 @@ const BookingForm: React.FC = () => {
   const containerRef = useRef<HTMLDivElement>(null);
 
   useEffect(() => {
+    // Load Calendly only when the booking section is close to the screen,
+    // so its scripts don't slow down the first load of the page.
+    const el = containerRef.current;
+    if (!el) return;
+    let started = false;
+    const observer = new IntersectionObserver((entries) => {
+      if (entries.some((e) => e.isIntersecting)) start();
+    }, { rootMargin: '800px 0px' });
+    function start() {
+      if (started) return;
+      started = true;
+      observer.disconnect();
+      loadCalendly();
+    }
+    observer.observe(el);
+    // A link to #contact jumps straight there; start right away in that case.
+    if (window.location.hash === '#contact') start();
+    return () => observer.disconnect();
+  }, []);
+
+  const loadCalendly = () => {
+    if (!document.getElementById('calendly-widget-css')) {
+      const link = document.createElement('link');
+      link.id = 'calendly-widget-css';
+      link.rel = 'stylesheet';
+      link.href = 'https://assets.calendly.com/assets/external/widget.css';
+      document.head.appendChild(link);
+    }
     const initWidget = () => {
       const calendly = (window as any).Calendly;
       if (calendly && containerRef.current) {
@@ -39,7 +67,7 @@ const BookingForm: React.FC = () => {
         };
       }
     }
-  }, []);
+  };
 
   return (
     <div className="w-full max-w-[1060px] bg-[var(--bg-primary)] border border-[var(--border-color)] overflow-hidden shadow-[0_32px_64px_-16px_rgba(0,0,0,0.5)] flex flex-col transition-colors duration-700">

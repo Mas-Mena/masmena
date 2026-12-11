@@ -5,7 +5,7 @@ import AnimatedTitle from '../ui/AnimatedTitle';
 const testimonials = [
   {
     id: 1,
-    image: "images/testimonials/super.webp",
+    image: "images/testimonials/1200/super.webp",
     quote: `"We chose the amazing team at MAS to elevate Super's visual identity, and they exceeded all our expectations! Their creativity and eye for detail gave our products a massive competitive edge. We couldn't be happier with the results.."`,
     author: "",
     title: "",
@@ -14,7 +14,7 @@ const testimonials = [
   },
   {
     id: 2,
-    image: "images/testimonials/MOG.webp",
+    image: "images/testimonials/1200/MOG.webp",
     quote: `"Building a unique marketplace like MOG from scratch was a massive challenge, but the team at MAS handled it flawlessly! They managed all our branding, marketing, and web development, bringing our vision to life perfectly."`,
     author: "",
     title: "",
@@ -161,6 +161,8 @@ const TestimonialCard: React.FC<TestimonialCardProps> = ({ testimonial, onVideoC
           <img 
             src={testimonial.image} 
             alt={`${testimonial.company} campaign`} 
+            loading="lazy"
+            decoding="async"
             className="w-full h-full object-cover transition-transform duration-[1.2s] ease-in-out group-hover:scale-105"
           />
         )}
